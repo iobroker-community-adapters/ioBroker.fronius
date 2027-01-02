@@ -1,10 +1,11 @@
 {
-    "Check IP": "Controleer het IP-adres",
+    "Check IP": "IP controleren",
+    "Enable adapter first": "Activeer eerst de instantie",
     "IP address of the Fronius inverter": "IP-adres van de Fronius-omvormer",
-    "IP(192.168.x.x) or URL(sub.domain.tld)": "IP (192.168.x.x) of URL (subdomain.tld)",
-    "Polling interval archive in seconds": "Polling-intervalarchief in seconden",
-    "Polling interval in seconds": "Polling-interval in seconden",
-    "Query interval": "navraaginterval",
-    "Query interval archive": "Query-intervalarchief",
-    "on save adapter restarts with new config immediately": "Wanneer u instellingen opslaat, worden de adapters onmiddellijk opnieuw gestart."
+    "IP(192.168.x.x) or URL(sub.domain.tld)": "IP-adres (192.168.x.x) of hostnaam (sub.domain.tld)",
+    "Polling interval archive in seconds": "Opvraaginterval van archiefgegevens in seconden",
+    "Polling interval in seconds": "Opvraaginterval in seconden",
+    "Query interval": "Opvraaginterval",
+    "Query interval archive": "Opvraaginterval van archiefgegevens",
+    "on save adapter restarts with new config immediately": "Bij het opslaan wordt de adapter direct opnieuw gestart met de nieuwe instellingen"
 }

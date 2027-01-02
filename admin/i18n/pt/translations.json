@@ -1,10 +1,11 @@
 {
-    "Check IP": "Verifique o endereço IP",
+    "Check IP": "Verificar IP",
+    "Enable adapter first": "Ative a instância primeiro",
     "IP address of the Fronius inverter": "Endereço IP do inversor Fronius",
-    "IP(192.168.x.x) or URL(sub.domain.tld)": "IP (192.168.x.x) ou URL (subdomínio.tld)",
-    "Polling interval archive in seconds": "Arquivo de intervalo de sondagem em segundos",
-    "Polling interval in seconds": "Intervalo de sondagem em segundos",
-    "Query interval": "intervalo de pesquisa",
-    "Query interval archive": "Arquivo de intervalo de consulta",
-    "on save adapter restarts with new config immediately": "Ao salvar as configurações dos adaptadores, será reiniciado imediatamente."
+    "IP(192.168.x.x) or URL(sub.domain.tld)": "Endereço IP (192.168.x.x) ou nome do host (sub.domain.tld)",
+    "Polling interval archive in seconds": "Intervalo de consulta dos dados de arquivo em segundos",
+    "Polling interval in seconds": "Intervalo de consulta em segundos",
+    "Query interval": "Intervalo de consulta",
+    "Query interval archive": "Intervalo de consulta dos dados de arquivo",
+    "on save adapter restarts with new config immediately": "Ao salvar, o adaptador é reiniciado imediatamente com as novas configurações"
 }

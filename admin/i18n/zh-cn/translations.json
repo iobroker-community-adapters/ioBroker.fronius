@@ -1,10 +1,11 @@
 {
-    "Check IP": "检查IP",
-    "IP address of the Fronius inverter": "Fronius逆变器的IP地址",
-    "IP(192.168.x.x) or URL(sub.domain.tld)": "IP（192.168.x.x）或URL（sub.domain.tld）",
-    "Polling interval archive in seconds": "轮询间隔存档（以秒为单位）",
-    "Polling interval in seconds": "轮询间隔，以秒为单位。",
-    "Query interval": "查询间隔",
-    "Query interval archive": "查询间隔存档",
-    "on save adapter restarts with new config immediately": "保存适配器立即重新启动新配置"
+    "Check IP": "检查 IP",
+    "Enable adapter first": "请先启用实例",
+    "IP address of the Fronius inverter": "Fronius 逆变器的 IP 地址",
+    "IP(192.168.x.x) or URL(sub.domain.tld)": "IP 地址（192.168.x.x）或主机名（sub.domain.tld）",
+    "Polling interval archive in seconds": "归档数据轮询间隔（秒）",
+    "Polling interval in seconds": "轮询间隔（秒）",
+    "Query interval": "轮询间隔",
+    "Query interval archive": "归档数据轮询间隔",
+    "on save adapter restarts with new config immediately": "保存后，适配器会立即以新配置重新启动"
 }

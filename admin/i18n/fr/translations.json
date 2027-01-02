@@ -1,10 +1,11 @@
 {
-    "Check IP": "Vérifiez l'adresse IP",
+    "Check IP": "Vérifier l'IP",
+    "Enable adapter first": "Activez d'abord l'instance",
     "IP address of the Fronius inverter": "Adresse IP de l'onduleur Fronius",
-    "IP(192.168.x.x) or URL(sub.domain.tld)": "IP (192.168.x.x) ou URL (subdomain.tld)",
-    "Polling interval archive in seconds": "Archivage d'intervalle d'interrogation en secondes",
+    "IP(192.168.x.x) or URL(sub.domain.tld)": "Adresse IP (192.168.x.x) ou nom d'hôte (sub.domain.tld)",
+    "Polling interval archive in seconds": "Intervalle d'interrogation des données d'archive en secondes",
     "Polling interval in seconds": "Intervalle d'interrogation en secondes",
-    "Query interval": "intervalle d'interrogation",
-    "Query interval archive": "Archive d'intervalle de requête",
-    "on save adapter restarts with new config immediately": "Lors de l'enregistrement des paramètres des adaptateurs sera redémarré immédiatement."
+    "Query interval": "Intervalle d'interrogation",
+    "Query interval archive": "Intervalle d'interrogation des données d'archive",
+    "on save adapter restarts with new config immediately": "À l'enregistrement, l'adaptateur redémarre immédiatement avec les nouveaux paramètres"
 }
