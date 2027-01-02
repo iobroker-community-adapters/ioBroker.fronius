@@ -32,7 +32,7 @@ This is an ioBroker adapter for your Fronius PV inverter with Fronius Datalogger
 
 ## Installation
 
-For installation no special setup is needed. Just install the Adapter and start the instance. Then go to the Adapter configuration. In the configuration section enter the IP Address or URL for your Inverter. Then you need to press the "check IP" button. This is needed to trigger a check and reading the system configuration. This system configuration is needed to control the API calls later on.
+For installation no special setup is needed. Just install the Adapter and start the instance. Then go to the Adapter configuration. In the configuration section enter the IP address or host name of the inverter. Then you need to press the "Check IP" button. This is needed to trigger a check and reading the system configuration. This system configuration is needed to control the API calls later on.
 
 Note for upgrade from V1 to V2 of the adapter. Please refer to [DatastructureMapping_V1.3-V2.0.pdf](doc/DatastructureMapping_V1.3-V2.0.pdf). It is recommended to check the above document carefully and delete the no longer available or moved states manually.
 
@@ -106,6 +106,7 @@ The following request are sent to the API. But the availlable datapoints strongl
 -->
 ### **WORK IN PROGRESS**
 - (copilot) Adapter requires node.js >= 22.22.2 now
+- (@Apollon77) Revised all texts and the translations
 
 ### 2.2.0 (2026-03-07)
 - (iobroker-bot) Adapter requires node.js >= 20 now.

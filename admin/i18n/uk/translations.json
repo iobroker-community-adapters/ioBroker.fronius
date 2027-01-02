@@ -1,10 +1,11 @@
 {
-    "Check IP": "Перевірте IP",
+    "Check IP": "Перевірити IP",
+    "Enable adapter first": "Спочатку увімкніть екземпляр",
     "IP address of the Fronius inverter": "IP-адреса інвертора Fronius",
-    "IP(192.168.x.x) or URL(sub.domain.tld)": "IP(192.168.x.x) або URL(sub.domain.tld)",
-    "Polling interval archive in seconds": "Архів інтервалу опитування в секундах",
+    "IP(192.168.x.x) or URL(sub.domain.tld)": "IP-адреса (192.168.x.x) або ім’я хоста (sub.domain.tld)",
+    "Polling interval archive in seconds": "Інтервал опитування архівних даних у секундах",
     "Polling interval in seconds": "Інтервал опитування в секундах",
-    "Query interval": "Інтервал запиту",
-    "Query interval archive": "Архів інтервалів запитів",
-    "on save adapter restarts with new config immediately": "під час збереження адаптер негайно перезавантажується з новою конфігурацією"
+    "Query interval": "Інтервал опитування",
+    "Query interval archive": "Інтервал опитування архівних даних",
+    "on save adapter restarts with new config immediately": "Під час збереження адаптер одразу перезапускається з новими налаштуваннями"
 }

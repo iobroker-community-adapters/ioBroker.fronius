@@ -1,10 +1,11 @@
 {
     "Check IP": "Check IP",
+    "Enable adapter first": "Enable the instance first",
     "IP address of the Fronius inverter": "IP address of the Fronius inverter",
-    "IP(192.168.x.x) or URL(sub.domain.tld)": "IP(192.168.x.x) or URL(sub.domain.tld)",
-    "Polling interval archive in seconds": "Polling interval archive in seconds",
+    "IP(192.168.x.x) or URL(sub.domain.tld)": "IP address (192.168.x.x) or host name (sub.domain.tld)",
+    "Polling interval archive in seconds": "Polling interval for archive data in seconds",
     "Polling interval in seconds": "Polling interval in seconds",
     "Query interval": "Query interval",
-    "Query interval archive": "Query interval archive",
-    "on save adapter restarts with new config immediately": "on save adapter restarts with new config immediately"
+    "Query interval archive": "Archive data query interval",
+    "on save adapter restarts with new config immediately": "On save the adapter restarts with new configuration immediately"
 }
